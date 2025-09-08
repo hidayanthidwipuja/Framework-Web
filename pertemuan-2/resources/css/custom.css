@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; 
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+}
+
+.profile-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    padding: 30px;
+    max-width: 450px;
+    width: 90%; 
+    text-align: center;
+    transition: transform 0.3s ease; 
+}
+
+.profile-card:hover {
+    transform: translateY(-5px); 
+}
+
+.profile-card h1 {
+    color: #007bff; 
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.profile-card p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.profile-card strong {
+    color: #555;
+}
+
+.profile-card ul {
+    list-style: none; 
+    padding: 0;
+    margin-top: 20px;
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 10px; 
+}
+
+.profile-card ul li {
+    background-color: #e9f5ff; 
+    color: #007bff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.button-container {
+    margin-top: 30px;
+}
+
+#skillHighlightButton {
+    background-color: #28a745; 
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#skillHighlightButton:hover {
+    background-color: #218838; 
+    transform: translateY(-2px);
+}
